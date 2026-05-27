@@ -1,0 +1,15 @@
+# Compiled binaries
+/violentmonkey-git-rebaser
+/dist/
+*.exe
+
+# Go test/coverage output
+*.test
+*.out
+coverage.txt
+
+# Editor / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
